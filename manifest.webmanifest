@@ -1,6 +1,6 @@
 {
-  "name": "Simulateur de presbyacousie",
-  "short_name": "Presbyacousie",
+  "name": "Simulateur d'audition binaural",
+  "short_name": "Audition",
   "description": "Simulation pédagogique de la presbyacousie : perte par bande, élargissement des filtres auditifs, recrutement.",
   "lang": "fr",
   "start_url": "./index.html",
